@@ -1,0 +1,16 @@
+{
+  "//": "Copy the relevant parts into your project's .claude/settings.json. The Stop hook enforces task-state integrity before Claude ends a turn. See .claude/hooks/verify-tasks.sh.",
+  "hooks": {
+    "Stop": [
+      {
+        "matcher": "",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "bash .claude/hooks/verify-tasks.sh"
+          }
+        ]
+      }
+    ]
+  }
+}
